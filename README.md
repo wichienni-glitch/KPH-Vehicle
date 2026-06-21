@@ -1,61 +1,28 @@
 # KPH-Vehicle
-Vehicle Management System Kamphaeng Saen Hospital
-name: kph_vehicle
-description: Vehicle Management System - Kamphaeng Saen Hospital
 
-publish_to: 'none'
+ระบบบริหารงานยานพาหนะ  
+โรงพยาบาลกำแพงแสน
 
-version: 1.0.0+1
+## ภาพรวม
 
-environment:
-  sdk: ">=3.5.0 <4.0.0"
+ระบบสำหรับบริหารการขอใช้รถราชการ รองรับการขอใช้รถภายในจังหวัดและต่างจังหวัด พร้อมระบบอนุมัติ 4 ระดับ การจัดรถ การจัดคนขับ และรายงาน
 
-dependencies:
-  flutter:
-    sdk: flutter
+## เทคโนโลยี
 
-  cupertino_icons: ^1.0.8
+- Flutter
+- Laravel 12
+- MySQL
+- Firebase Cloud Messaging
+- LINE OA
 
-  provider: ^6.1.2
+## ผู้ใช้งาน
 
-  dio: ^5.7.0
+- ผู้ขอใช้รถ
+- หัวหน้างานยานพาหนะ
+- หัวหน้าบริหารงานทั่วไป
+- ผู้อำนวยการโรงพยาบาล
+- ผู้ดูแลระบบ
 
-  shared_preferences: ^2.3.2
+## สถานะโครงการ
 
-  intl: ^0.19.0
-
-  google_fonts: ^6.2.1
-
-  image_picker: ^1.1.2
-
-  file_picker: ^8.1.2
-
-  flutter_svg: ^2.0.10
-
-  table_calendar: ^3.1.2
-
-  qr_flutter: ^4.1.0
-
-  signature: ^5.5.0
-
-  firebase_core: ^3.15.1
-
-  firebase_messaging: ^15.2.7
-
-  flutter_local_notifications: ^19.4.0
-
-  connectivity_plus: ^6.1.4
-
-  package_info_plus: ^8.3.0
-
-flutter:
-
-  uses-material-design: true
-
-  assets:
-
-    - assets/logo/
-
-    - assets/images/
-
-    - assets/icons/
+กำลังพัฒนาโดย ChatGPT ร่วมกับผู้ใช้งาน
